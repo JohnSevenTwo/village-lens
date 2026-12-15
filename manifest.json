@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Village Lens · Myanmar",
+  "description": "Highlight Myanmar places in Burmese and English text. Open MIMU town and village coordinates and compare township matches.",
+  "version": "2.1.0",
+  "minimum_chrome_version": "105",
+  "permissions": ["activeTab", "scripting", "contextMenus"],
+  "optional_host_permissions": ["https://*/*","http://*/*"],
+  "action": { "default_title": "Village Lens · Scan or refresh this page" },
+  "icons": {"16":"icon16.png", "32":"icon32.png","48":"icon48.png","128":"icon128.png"},
+  "background": { "service_worker": "worker2.js" },
+  "options_page": "setup.html"
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Village Lens · Myanmar</title><link rel="icon" href="icon32.png"><link rel="stylesheet" href="setup.css">
+</head><body>
+<header><div class="wrap bar"><img src="icon48.png" width="36" height="36" alt=""><b>Village Lens</b><span>Myanmar</span><a href="https://themimu.info/place-codes" target="_blank" rel="noreferrer">MIMU Place Codes ↗</a></div></header>
+<main class="wrap">
+<section id="site" hidden>
+<h2>Automatic highlights</h2>
+<p id="domain"></p>
+<button id="siteToggle">Enable on this site</button>
+<p class="hint" id="siteStatus" role="status"></p>
+</section>
+<div class="intro">
+<div class="eyebrow">BURMESE &amp; ENGLISH</div>
+<h1>From a place name<br>to a point on the map.</h1>
+<p>Find places in Burmese or English text. Township names open the matching town’s pin and help identify nearby village names.</p>
+<svg viewBox="0 0 250 210" aria-hidden="true">
+<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#d3e2d6" stroke-width="1"/></pattern></defs>
+<circle cx="128" cy="106" r="95" fill="url(#grid)"/>
+<g fill="none" stroke="#a9cbb9" stroke-width="1.6"><path d="M15 90Q50 105 74 52T189 30M10 105Q75 128 90 59T210 54M23 127Q80 143 104 73T226 83M32 155Q84 164 129 104T235 107M49 172Q100 186 146 127T228 139M75 190Q128 198 162 150T212 168"/></g>
+<path d="M41 128q19-22 49 1t55-4" stroke="#c5882e" stroke-width="3" stroke-dasharray="5 6" fill="none"/>
+<circle cx="41" cy="128" r="7" stroke="#fff9ef" stroke-width="3" fill="#db9634"/>
+<ellipse cx="149" cy="131" rx="19" ry="6" fill="#abc7ae"/>
+<path d="M149 131C140 118 114 91 114 71a35 35 0 1 1 70 0c0 20-26 47-35 60" fill="#086256"/><circle cx="149" cy="71" r="13" fill="#f8c763"/>
+</svg>
+</div>
+<section id="ready" hidden>
+<div class="row"><h2>Read a page</h2><span class="badge">Local index ready</span></div>
+<p>Open a page and click <b>Village Lens</b>. Click a highlight to inspect it, choose <b>Map</b> to see the article’s pins or <b>Auto</b> to scan that site on future visits. Select text and right-click <b>Find place in MIMU</b> to correct a name.</p>
+<hr>
+<div class="row"><h2>Or paste text here</h2><button class="link" id="sample">Use example</button></div>
+<textarea id="input" placeholder="Paste Burmese or English text…" rows="3"></textarea>
+<button id="scan">Highlight places</button>
+<div id="preview" hidden></div>
+</section>
+<section id="preferences" hidden>
+<h2>Reading settings</h2>
+<label for="encoding">Burmese encoding</label>
+<select id="encoding"><option value="auto">Detect automatically</option><option value="unicode">Unicode only</option><option value="zawgyi">Zawgyi only</option></select>
+<p class="hint">Only the internal copy is converted. Rescan after changing this setting.</p>
+<hr><h2>Automatic highlights</h2><div id="sites"></div>
+<hr><h2>Remembered spellings</h2><div id="saved"></div>
+</section>
+<section>
+<div class="row"><h2 id="db">Set up the place index</h2><span class="badge">MIMU v9.7</span></div>
+<p id="info">Import the January 2026 Countrywide workbook once. Matching runs locally, and your page text stays in this browser.</p>
+<div id="actions"><button id="choose">Choose workbook…</button><input hidden type="file" id="file" accept=".xlsm"></div>
+<div role="status" id="status"></div>
+<p class="hint">Select <b>Myanmar_PCodes_Release_9.7_Jan2026_Countrywide.xlsm</b>. No need to open Excel or enable macros. If you need a copy, <a href="https://themimu.info/sites/themimu.info/files/documents/Myanmar_PCodes_Release_9.7_Jan2026_Countrywide.xlsm" target="_blank" rel="noreferrer">download the full workbook from MIMU</a>.</p>
+</section>
+<footer>Data © Myanmar Information Management Unit (MIMU), 2026. For non-commercial use under <a href="https://themimu.info/mimu-terms-conditions" target="_blank" rel="noreferrer">MIMU’s terms</a>. The offline map uses approximate 2019 boundaries. Online layers request the visible map area from OpenStreetMap or NASA. A map link sends the selected coordinates or place name to that provider. Verify the location before relying on it.</footer>
+</main>
+<script src="store.js"></script><script src="cartography.js"></script><script src="atlas.js"></script><script src="reader.js"></script><script src="setup.js"></script></body></html>

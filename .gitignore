@@ -1,0 +1,9 @@
+*.xls*
+*.zip
+*.csv
+*.log
+.env*
+node_modules/
+work/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6ef;color:#143e38;font:16px/1.6 "Segoe UI",sans-serif}
+.wrap{max-width:814px;margin:auto;padding:0 24px}
+header{background:#fffefa;border-bottom:1px solid #dae2d9}
+.bar,.row,#actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{height:74px;font-size:19px;letter-spacing:-.4px}
+.bar span{font-size:14px;color:#668078;border-left:1px solid #cdd9d0;padding-left:13px}
+.bar a{margin-left:auto;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:0}
+a{color:#076a59;text-underline-offset:3px}
+.intro{position:relative;padding:46px 0 27px}
+svg{position:absolute;width:31%;right:0;top:11%}
+.eyebrow{font-size:11px;font-weight:750;letter-spacing:2px;color:#116e5d}
+h1{font:normal clamp(34px,5vw,50px)/1.07 Georgia,serif;letter-spacing:-1.6px;margin:12px 0 14px}
+p{margin:9px 0 19px;color:#48645e}
+.intro p{max-width:64%;margin-bottom:4px}
+section{padding:27px 30px;background:#fffefa;border:1px solid #d5e0d6;border-radius:20px;box-shadow:0 4px 12px #203c3005;margin-top:15px}
+.row{justify-content:space-between}
+h2{font-size:21px;letter-spacing:-.6px;margin:0}
+.badge{color:#086350;background:#e4f2e9;padding:5px 12px;font-size:12px;border-radius:30px;font-weight:650}
+button{color:white;background:#096257;border:1px solid transparent;border-radius:10px;font:600 15px "Segoe UI",sans-serif;padding:12px 19px;cursor:pointer}
+button:hover{filter:brightness(.91)}button:disabled{opacity:.6;cursor:progress}
+.secondary{background:#fffefa;color:#12534a;border-color:#aec6bb}
+.link{background:none;color:#086454;padding:4px 0;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.hint,footer{font-size:13px;color:#567169;margin:16px 0 0}
+#status:not(:empty){margin-top:14px;font-size:14px;font-weight:600}
+#status.error{color:#a1371e}
+hr{border:none;border-top:1px solid #dce5db;margin:24px 0 20px}
+textarea,#preview{width:100%;margin:12px 0;display:block;padding:14px 16px;border:1px solid #bed1c5;border-radius:10px;font:17px/2 "Myanmar Text","Segoe UI",sans-serif;color:#193d36;resize:vertical;white-space:pre-wrap;overflow-wrap:anywhere}
+#preview{border:0;background:#f3f6f1;margin-top:20px}
+[hidden]{display:none!important}
+footer{padding:6px 6px 38px}
+@media(max-width:670px){svg,.bar span{display:none}.intro p{max-width:100%}.wrap{padding:0 14px}section{padding:22px}.bar a{font-size:12px}}
+.pref{font-size:14px;color:#49675f;padding:8px 0;overflow-wrap:anywhere}
+.pref span{flex:1}
+#encoding{font:inherit;margin:10px 0 0 12px;color:#16473f;border:1px solid #c1d8ce;border-radius:8px;background:#fff;padding:6px}
+#site{border-color:#5b9489;background:#f3fff8}
